@@ -36,5 +36,7 @@ A web portal where visitors try small web tools. Audience: Operations Management
 
 ### Phases
 1. **Phase 1: portal plus its first tool.** The homepage, the shared header and theme toggle, and one tool: the Process Chart. The visitor enters steps (description, symbol, time, optional distance) and gets a process chart, time bars and totals.
+   - [x] Portal homepage with a "Tool 1 — coming soon" placeholder card that opens a placeholder page and links back (`tools/tool-1/`).
+   - [ ] First real tool. A draft Process Chart exists in `tools/process-chart/` but is not linked from the homepage and has not been tested.
 2. **Phase 2: more tools.** Add further Operations Management tools, one at a time, using the steps above. Which tools is still to be decided.
 3. **Phase 3: extras (ideas only).** Possible later additions, such as time-study calculations, saving or exporting results, and importing data. Nothing here is committed.
