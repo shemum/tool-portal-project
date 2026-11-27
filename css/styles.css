@@ -231,7 +231,7 @@ input[aria-invalid="true"] { border-color: var(--danger); }
   .step-head,
   .row {
     display: grid;
-    grid-template-columns: 2rem minmax(0, 2fr) 9rem 6rem 7rem auto;
+    grid-template-columns: 2rem minmax(0, 2fr) 9rem 6rem 7rem 10rem;
     gap: 8px;
     align-items: center;
   }
