@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Process Chart – Operations Tools Portal</title>
+  <meta name="description" content="Build a flow process chart with step times and see where the time goes.">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <script src="../../js/theme.js"></script>
+  <script src="../../js/process-chart.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html">Operations Tools Portal</a>
+      <button type="button" class="btn" id="theme-toggle">Switch to dark theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Process Chart</h1>
+    <p class="muted">
+      List each step of a job in order. Give each step a symbol and a time.
+      The chart and totals update as you type.
+    </p>
+
+    <section class="panel" aria-labelledby="enter-title">
+      <h2 id="enter-title">1. Enter the steps</h2>
+      <p class="hint">
+        Symbols: <strong>Operation</strong> (work is done),
+        <strong>Transport</strong> (something moves),
+        <strong>Inspection</strong> (checked),
+        <strong>Delay</strong> (waiting),
+        <strong>Storage</strong> (held until needed).
+      </p>
+
+      <div class="step-head" aria-hidden="true">
+        <span>#</span>
+        <span>Step description</span>
+        <span>Symbol</span>
+        <span>Time (min)</span>
+        <span>Distance (m)</span>
+        <span></span>
+      </div>
+      <div id="step-list" role="list"></div>
+
+      <div class="button-row">
+        <button type="button" class="btn btn-primary" id="add-step">Add step</button>
+        <button type="button" class="btn" id="load-example">Load example</button>
+        <button type="button" class="btn" id="clear-all">Clear all</button>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" aria-labelledby="results-title">
+      <h2 id="results-title">2. Results</h2>
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Runs entirely in your browser. Nothing you enter is saved or sent anywhere.</div>
+  </footer>
+</body>
+</html>
